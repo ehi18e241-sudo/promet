@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V Team | مساعد البرومبت</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل العلوي -->
+    <nav class="navbar">
+        <div class="logo">V-TEAM<span class="cursor-blink">_</span></div>
+        <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#prompts-area">البرومبتات</a></li>
+            <li><a href="#how-to">كيف تستخدمنا؟</a></li>
+        </ul>
+    </nav>
+
+    <!-- الواجهة الرئيسية (الداكنة - لمسة السايبر) -->
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <!-- النص اللي راح ينكتب تلقائياً بالجافاسكربت -->
+            <h1 id="typewriter-text"></h1>
+            <p>المنصة الأسرع للوصول إلى الأوامر (Prompts) الاحترافية التي تحتاجها.</p>
+            
+            <!-- شريط البحث -->
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ابحث عن برومبت... (مثال: برمجة، حماية، كتابة)">
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم البرومبتات (الواجهة البيضاء اللي طلبتها) -->
+    <section id="prompts-area" class="white-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">مكتبة الأوامر</h2>
+            </div>
+            
+            <!-- شبكة الكروت (تشتغل بالعرض) -->
+            <div class="grid-container" id="promptsGrid">
+                
+                <!-- كارت 1 -->
+                <div class="prompt-card">
+                    <h3>محلل الأكواد 👨‍💻</h3>
+                    <p class="prompt-text" id="prompt-1">تصرف كمهندس برمجيات خبير. قم بتحليل الكود التالي واكتشاف الثغرات الأمنية مع تقديم حلول لتحسين الأداء: [ضع الكود هنا]</p>
+                    <button class="copy-btn" onclick="copyPrompt('prompt-1', this)">نسخ البرومبت</button>
+                </div>
+
+                <!-- كارت 2 -->
+                <div class="prompt-card">
+                    <h3>مختبر الاختراق 🛡️</h3>
+                    <p class="prompt-text" id="prompt-2">تصرف كخبير أمن سيبراني. أعطني خطوات عملية لاختبار اختراق تطبيق ويب باستخدام Nmap و Metasploit في بيئة آمنة (Lab).</p>
+                    <button class="copy-btn" onclick="copyPrompt('prompt-2', this)">نسخ البرومبت</button>
+                </div>
+
+                <!-- كارت 3 -->
+                <div class="prompt-card">
+                    <h3>مصمم الواجهات 🎨</h3>
+                    <p class="prompt-text" id="prompt-3">أريد بناء واجهة موقع باستخدام HTML5 و CSS3 فقط. اكتب لي الهيكلية الأساسية مع تصميم بسيط يعتمد على التباين العالي (High Contrast).</p>
+                    <button class="copy-btn" onclick="copyPrompt('prompt-3', this)">نسخ البرومبت</button>
+                </div>
+
+                <!-- كارت 4 -->
+                <div class="prompt-card">
+                    <h3>مصحح الأخطاء 🐛</h3>
+                    <p class="prompt-text" id="prompt-4">لدي خطأ في كود الجافاسكربت الخاص بي. الخطأ يظهر في الـ Console كالتالي: [ضع الخطأ هنا]. اشرح لي سبب الخطأ وكيفية حله.</p>
+                    <button class="copy-btn" onclick="copyPrompt('prompt-4', this)">نسخ البرومبت</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer>
+        <p>تم التطوير بواسطة Team V © 2026 | أقصى أداء بدون إطارات عمل.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
